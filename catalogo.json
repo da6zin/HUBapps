@@ -1,0 +1,36 @@
+{
+  "apps": [
+    {
+      "id": "autoclicker",
+      "nome": "Auto Clicker",
+      "descricao": "Repete teclas e cliques do mouse com intervalos configuráveis. F6 liga/desliga, F7 captura a posição, F8 sai.",
+      "versao": "1.0",
+      "zip": "zips/autoclicker-1.0.zip",
+      "sha256": "14371fcf9749ccc42c6eb8dad9b1bf540b01cc5b5db981f0f345a1e227e8d3a3"
+    },
+    {
+      "id": "despertador",
+      "nome": "Despertador",
+      "descricao": "Alarme de hora em hora no minuto que você escolher, com aviso no celular pelo ntfy.",
+      "versao": "1.0",
+      "zip": "zips/despertador-1.0.zip",
+      "sha256": "84435070a5ad4c1dcd854630cc74fbd67fcc7f00bc4b5ded173cb7f719ebe546"
+    },
+    {
+      "id": "monitor",
+      "nome": "Monitor de Passagens",
+      "descricao": "Vigia várias origens, destinos e dias em fila (todas na mesma rodada) e avisa no celular e no Hub quando abrir venda e tiver lugar. Não compra nada.",
+      "versao": "2.2",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/monitor-2.2/monitor-2.2.zip",
+      "sha256": "2f244ad9f7ea811ed0d849d21075ab4d8efe463572cdaecd9e29692696eeefa9"
+    },
+    {
+      "id": "passagens",
+      "nome": "Passagens Vale",
+      "descricao": "Preenche a compra de passagens do Trem de Passageiros (EFVM) até a escolha de assentos. Uso pessoal.",
+      "versao": "1.3",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/passagens-1.3/passagens-1.3.zip",
+      "sha256": "83ef35a71c2932cce9dc2eebac834fd324bd7bb12c55624522aa1049337b3e23"
+    }
+  ]
+}
