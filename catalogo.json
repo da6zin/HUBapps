@@ -1,12 +1,20 @@
 {
   "apps": [
     {
+      "id": "gible",
+      "nome": "Gible do Blue",
+      "descricao": "Mostra hora por hora as mortes do Gible no mundo Blue (do server save às 09:00 ao próximo), com a estimativa de minuto do spawn, e guarda os locais da caverna (guia do Ryudo + suas anotações).",
+      "versao": "1.1",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/gible-1.1/gible-1.1.zip",
+      "sha256": "b6c2e16690d46141284f2b9bf2b55c7a2a437cf9b24a4183d8e5da9815d7d86a"
+    },
+    {
       "id": "autoclicker",
       "nome": "Auto Clicker",
-      "descricao": "Repete teclas e cliques do mouse com intervalos configuráveis. F6 liga/desliga, F7 captura a posição, F8 sai.",
-      "versao": "1.0",
-      "zip": "https://github.com/da6zin/HUBapps/releases/download/autoclicker-1.0/autoclicker-1.0.zip",
-      "sha256": "5e64a269728158b378d8d488269c141df4a71749261ea45d53c9fa89e278b366"
+      "descricao": "Repete teclas e cliques do mouse com intervalos configuráveis, ou em sequência (ex.: A e depois D, um de cada vez). F6 liga/desliga, F7 captura a posição, F8 sai.",
+      "versao": "1.1",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/autoclicker-1.1/autoclicker-1.1.zip",
+      "sha256": "8c56af79df99c660314f3da6bd1c4e61e72a0ae4ec5b21e7c6bdc0c474b1d04a"
     },
     {
       "id": "capturas",
@@ -14,39 +22,79 @@
       "descricao": "Aperte F2, recorte a área da tela, desenhe setas, textos, passos e borrões, e já copie para colar. Tudo fica no histórico aqui.",
       "versao": "1.0",
       "zip": "https://github.com/da6zin/HUBapps/releases/download/capturas-1.0/capturas-1.0.zip",
-      "sha256": "8c739aad48745ec2a8c44d94416ffde2e9f14c1e55482d3c4ceae990fc9c3398"
+      "sha256": "25432a249c9a67eb59201e630803eb2c1f82d19ae567d709c8ac9f87a7af802f"
+    },
+    {
+      "id": "compras",
+      "nome": "Lista de compras",
+      "descricao": "Lista por categoria (corredores do mercado), marca o que já comprou, entende “2x leite” e sugere o que você costuma comprar.",
+      "versao": "1.0",
+      "zip": "zips/compras-1.0.zip",
+      "sha256": "2fdda991fdae304a323c2fcbb6151125760d3538275fd01c419631fb622d3569"
     },
     {
       "id": "despertador",
       "nome": "Despertador",
-      "descricao": "Alarme de hora em hora no minuto que você escolher, com aviso no celular pelo ntfy.",
+      "descricao": "Vários despertadores: diário nos dias da semana, dia específico (que se apaga sozinho), vários seguidos a cada X minutos e de hora em hora. Soneca, mensagem, temporizador e aviso no celular.",
+      "versao": "2.0",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/despertador-2.0/despertador-2.0.zip",
+      "sha256": "e1728172f6e8b10f3056ae2a40a9d1c5033f2aa8b7630e27696c61062d4c7d7f"
+    },
+    {
+      "id": "digitador",
+      "nome": "Digitador de textos",
+      "descricao": "Digite @atalho e aperte espaço ou Tab em qualquer programa: o texto salvo (e-mail, endereço, CPF) aparece no lugar. Dados sensíveis ficam criptografados.",
       "versao": "1.0",
-      "zip": "https://github.com/da6zin/HUBapps/releases/download/despertador-1.0/despertador-1.0.zip",
-      "sha256": "1aa01bad2edaeb8678bf27529cf4c16389d0134084e2a2f3ba217b0720a301f2"
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/digitador-1.0/digitador-1.0.zip",
+      "sha256": "623c3b6676b44187d8c135a5380213ca003a4e355f1b5b52cb5f7a86ed64098c"
+    },
+    {
+      "id": "jornal",
+      "nome": "Jornal",
+      "descricao": "Uma edição de jornal por dia (às 17h): principais notícias do Brasil e do mundo, clima das suas cidades, com histórico de 3 dias e opção de baixar.",
+      "versao": "1.0",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/jornal-1.0/jornal-1.0.zip",
+      "sha256": "828167d2fdfb680d397ea7a0ca5039a6c18f904957866f21cd26d3a98c00bd57"
     },
     {
       "id": "notas",
       "nome": "Notas rápidas",
       "descricao": "Post-its na tela: aperte F1 em qualquer lugar, anote e deixe por cima de tudo. Aceita comandos como /conta 10+2, /lembrar e /lista. Ao fechar, a nota fica guardada aqui.",
-      "versao": "1.1",
-      "zip": "https://github.com/da6zin/HUBapps/releases/download/notas-1.1/notas-1.1.zip",
-      "sha256": "576e2bf61b8476455552dd5a26a8de3adf6091da62c336f8232e17fd92ec4e84"
+      "versao": "1.2.2",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/notas-1.2.2/notas-1.2.2.zip",
+      "sha256": "1e903e274b81cf396f9ec9e30ef9146418397928c82a2bf4feeb92ab969a6e2a"
     },
     {
       "id": "monitor",
       "nome": "Monitor de Passagens",
       "descricao": "Vigia várias origens, destinos e dias em fila (todas na mesma rodada) e avisa no celular e no Hub quando abrir venda e tiver lugar. Não compra nada.",
-      "versao": "2.2",
-      "zip": "https://github.com/da6zin/HUBapps/releases/download/monitor-2.2/monitor-2.2.zip",
-      "sha256": "0a34eb82e57729ac7026f3ae5cb40fad9921955630b17b3492c2d20c81ffe0f3"
+      "versao": "2.2.1",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/monitor-2.2.1/monitor-2.2.1.zip",
+      "sha256": "7fe694e267a79c3a444e8eb69c8c94c75e0cb5fdac08c61964999f0109ad9326"
     },
     {
       "id": "passagens",
       "nome": "Passagens Vale",
-      "descricao": "Preenche a compra de passagens do Trem de Passageiros (EFVM) até a escolha de assentos. Uso pessoal.",
-      "versao": "1.3",
-      "zip": "https://github.com/da6zin/HUBapps/releases/download/passagens-1.3/passagens-1.3.zip",
-      "sha256": "9ca4029762427729e00963249d4ff93eb90eab418b6561732baaa4e52830e165"
+      "descricao": "Preenche a compra de passagens do Trem de Passageiros (EFVM) no seu próprio Chrome (extensão) até a escolha de assentos; o pagamento é feito por você no Chrome normal. Uso pessoal.",
+      "versao": "2.1",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/passagens-2.1/passagens-2.1.zip",
+      "sha256": "f1922a4945f4c453bd6ad4bd6405753948aee6822f5c3499ec4a29985fbc7484"
+    },
+    {
+      "id": "otpinfos",
+      "nome": "OTPinfos",
+      "descricao": "Informações do otPokémon no mundo Blue: mortes do Gible hora por hora (do server save às 09:00 ao próximo) com a estimativa de minuto, locais da caverna (guia do Ryudo + suas anotações) e o horário das mortes dos Pokémon lendários/especiais, lido das páginas dos jogadores, com intervalo médio e estimativa da próxima. Aba Craft: todas as receitas do Craft System (da wiki) em árvore, com o que você já tem, quem dropa cada material e a lista do que falta juntar.",
+      "versao": "2.0.6",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/otpinfos-2.0.6/otpinfos-2.0.6.zip",
+      "sha256": "fcbf98cde919af63c4f88c3a0ca5c8933a8a94b21325fa0bac0999262a4f29fe"
+    },
+    {
+      "id": "downloads",
+      "nome": "Organizador de Downloads",
+      "descricao": "Separa a pasta Downloads por tipo (PDFs, imagens, instaladores…) com prévia e desfazer, e ajuda a limpar arquivos antigos mandando para a Lixeira.",
+      "versao": "1.0.7",
+      "zip": "https://github.com/da6zin/HUBapps/releases/download/downloads-1.0.7/downloads-1.0.7.zip",
+      "sha256": "0f7a5d5a611f88fbfa7e70c64a2467c20ed8a26079fd8806f74d50db93cda3cd"
     }
   ]
 }
