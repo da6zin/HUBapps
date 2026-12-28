@@ -8,7 +8,7 @@ Uma janelinha para Windows que reúne alguns apps pequenos num lugar só: você 
 |---|---|
 | **Monitor de Passagens** | Vigia o site do Trem de Passageiros da Vale (EFVM) e avisa no celular quando abrir venda **e** tiver lugar. Não compra nada. |
 | **Passagens Vale** | Preenche a compra de passagens até a escolha dos assentos. Você termina a compra. |
-| **Despertador** | Alarme de hora em hora, no minuto que você escolher, com aviso no celular. |
+| **Despertador** | Vários despertadores: dias da semana, dia específico, vários seguidos, de hora em hora, soneca e aviso no celular. |
 | **Auto Clicker** | Repete teclas e cliques do mouse com intervalos que você define. |
 
 ---
@@ -41,6 +41,10 @@ Quando sair uma versão nova, o Hub mostra uma faixa amarela no topo: **"⬆ app
 Configurações do Windows → Aplicativos → **HubApps** → Desinstalar.
 
 ---
+
+## 💚 Saúde dos apps
+
+O botão **💚 Saúde** do Hub mostra quanto de CPU e memória cada app está usando agora (incluindo processos que ele abre, como o navegador do Monitor), e deixa parar um app pesado.
 
 ## ⚙ Configurações do Hub
 
@@ -96,17 +100,28 @@ Preenche a compra no site da Vale até a escolha dos assentos. **Você** confere
 
 ### ⏰ Despertador
 
-Toca um alarme de hora em hora, no minuto que você escolher, e pode avisar o seu celular pelo **ntfy** (mesmo app do Monitor).
+Vários despertadores na mesma tela (**+ Novo despertador**), cada um com nome, mensagem, som e opção de avisar o celular. Quatro tipos:
+- **Diário / dias da semana:** um horário, nos dias que você marcar (atalhos Todos, Seg–Sex, Fim de semana).
+- **Dia específico:** uma data e um horário; pode **apagar sozinho depois de tocar** (ou ficar na lista como “já tocou”). Se o PC estava desligado na hora, aparece um aviso na aba 🔔.
+- **Vários seguidos:** do primeiro ao último horário, um a cada X minutos (ex.: 6:30 a 6:40, de 2 em 2 min); o editor mostra a lista de horários.
+- **De hora em hora:** todo dia no minuto escolhido (ex.: :58), com hora inicial e final. O despertador antigo virou um deste tipo.
 
-1. Em **Minuto do alarme**, escolha o minuto (00 a 59).
-2. Para o celular: instale o ntfy, assine o seu tópico e digite o mesmo nome em **Tópico ntfy (celular)**. A opção **Insistir** manda 3 avisos até você parar.
-3. Clique em **▶ Ativar alarme**. Use **⏸ Pausar alarme** para parar.
+Extras: **💤 Soneca** (botão Adiar na janela do alarme), **alarme que cresce** (começa baixinho e aumenta), 4 sons, duração, **⏭ Pular próxima** (para a série inteira do dia, nos “vários seguidos”), **⏸ Pausar até uma data** (férias), **⏱ Temporizador** (toca daqui a X minutos; 5, 10, 15 ou 30 com um clique) e **📱 aviso no celular** por despertador (ntfy; o tópico é um só, na parte de baixo, com botão Testar).
+
+Para o celular: instale o ntfy, assine o seu tópico e digite o mesmo nome em **Tópico ntfy**. A opção **Insistir** manda 3 avisos até você parar. O app fica na bandeja; marque em ⚙ Configurações › Meus apps › “Abrir com o Hub” para os despertadores tocarem sempre.
 
 ### 📝 Notas rápidas
-Post-its na tela. Aperte **F1** em qualquer programa: aparece uma nota nova perto do mouse, por cima de tudo. Arraste pela faixa de cima, redimensione pelo canto, troque a cor (🎨) e fixe ou solte (📌). Fechar (✕ ou Esc) guarda a nota; a janela do app lista todas para reabrir, buscar ou apagar. **Comandos dentro da nota:** escreva e aperte Enter, e a linha é trocada pelo resultado. Exemplos: `/conta 10+2` vira `10+2 = 12` (também `20% de 150`, `200 + 10%`), `/hoje`, `/daqui 10 dias`, `/dias 25/12`, `/lembrar 15:30 ligar pro João` (a nota abre e pisca na hora), `/lista` (☐ itens; clique no ☐ para marcar), `/senha 16`, `/sorteio a, b, c`, `/extenso 1250`, `/reais 1250,50`. Digite `/ajuda` para ver todos. Se o F1 estiver em uso, escolha outra tecla na janela. Para o F1 funcionar sempre, marque em ⚙ Configurações "Ligar as Notas rápidas junto com o Hub".
+Post-its na tela. Aperte **F1** em qualquer programa: aparece uma nota nova perto do mouse, por cima de tudo. Arraste pela faixa de cima, redimensione pelo canto, troque a cor (🎨) e fixe ou solte (📌). Fechar (✕ ou Esc) guarda a nota; a janela do app lista todas para reabrir, buscar ou apagar. **Comandos dentro da nota:** escreva e aperte Enter, e a linha é trocada pelo resultado. Exemplos: `/conta 10+2` vira `10+2 = 12` (também `20% de 150`, `200 + 10%`), `/hoje`, `/daqui 10 dias`, `/dias 25/12`, `/lembrar 15:30 ligar pro João` (a nota abre e pisca na hora), `/lista` (☐ itens; clique no ☐ para marcar), `/senha 16`, `/sorteio a, b, c`, `/extenso 1250`, `/reais 1250,50`. Ao digitar `/`, aparecem **sugestões** (filtram conforme você escreve; Enter ou Tab completa). O botão ❓ no topo da nota abre um post-it grande com todos os comandos; clique num comando para escrevê-lo na nota. Se o F1 estiver em uso, escolha outra tecla na janela. Para o F1 funcionar sempre, marque o app em ⚙ Configurações › Meus apps › “Abrir com o Hub”.
 
 ### 📸 Capturas de tela
 Aperte **F2**, arraste sobre a área que quer, e edite: seta, retângulo, elipse, linha, caneta, marca-texto, texto, **borrar** (para esconder dados) e **passos numerados**. **Enter** copia a imagem para colar (Ctrl+V) e guarda no histórico do app. Precisa do Pillow (`python -m pip install pillow`, o `criar_hub.bat` já cuida disso). Se usar a tecla PrintScreen, desligue a opção de usá-la para recortes nas configurações do Windows.
+
+### 📰 Jornal do Dia
+Uma edição de jornal por dia, às **17:00** (mude em ⚙ Configurar): manchetes do **Brasil** (G1, UOL, Folha, CNN Brasil) e do **mundo** (NYT, BBC, Guardian, Al Jazeera, em inglês), com o resumo do dia até aquele momento, mais o clima das suas cidades (agora, resto do dia, chuva hora a hora e 7 dias, com sol, vento e UV).
+- Abra pelo botão **📰 Jornal** do Hub: lista as últimas **3 edições** (as mais antigas são apagadas). **📖 Abrir** mostra a capa numa janela; **⬇ HTML** / **⬇ PDF** salvam para enviar.
+- Fica na bandeja. Para a edição sair sozinha às 17h, marque o Jornal em ⚙ Configurações › Meus apps › “Abrir com o Hub”. Se o PC estava desligado às 17h, a edição sai assim que o app abrir.
+- Sai um aviso na aba 🔔 Avisos quando a edição fica pronta. Cidades e fontes de notícias (RSS) são editáveis; quem não responder aparece como “sem resposta”.
+- Precisa de Chrome ou Edge para a janela e o PDF.
 
 ### 🖱️ Auto Clicker
 
@@ -138,3 +153,10 @@ Use com cuidado: ele clica de verdade onde o mouse estiver. Nunca use em jogos o
 - O Hub só baixa apps listados neste repositório e **confere a assinatura (sha256)** de cada arquivo antes de instalar.
 - Mesmo assim, ele executa programas: **só use um repositório em que você confia**.
 - Nada pessoal fica neste repositório. Suas senhas, e-mail e passageiros ficam só no seu PC.
+
+### 🎨 Personalizar o Hub
+Em ⚙ Configurações:
+- **Aparência:** modo escuro ou claro, cor de destaque do Hub e tamanho da letra (pequena, média, grande). O Hub pergunta se pode reiniciar para aplicar; os apps pegam o modo e o tamanho da letra quando são abertos de novo. Cada app tem a sua cor própria.
+- **Meus apps:** escolha quais aparecem no Hub, quais **abrem junto com o Hub** (ficam na bandeja) e a ordem (▲ ▼). Apps ocultos continuam instalados; é só marcar “Mostrar” de novo.
+- Cada cartão tem uma 💡 **dica** que muda por dia; o botão **?** mostra todas as dicas do app.
+- Apps novos podem ter cor própria com `"cor": "#rrggbb"` no `app.json`.
