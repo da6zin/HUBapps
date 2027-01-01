@@ -95,6 +95,30 @@
       "versao": "1.0.7",
       "zip": "https://github.com/da6zin/HUBapps/releases/download/downloads-1.0.7/downloads-1.0.7.zip",
       "sha256": "0f7a5d5a611f88fbfa7e70c64a2467c20ed8a26079fd8806f74d50db93cda3cd"
+    },
+    {
+      "id": "diagnostico_lag",
+      "nome": "Diagnóstico de lag",
+      "descricao": "Testa ao mesmo tempo seu roteador, o provedor e o servidor do jogo, e diz de onde vem o lag.",
+      "versao": "1.0",
+      "zip": "zips/diagnostico_lag-1.0.zip",
+      "sha256": "26c33fbf722fb36c61cf194060b7e5bf74d3256567c84775f4a7db8bfcf8f162"
+    },
+    {
+      "id": "arquivos_celular",
+      "nome": "Arquivos celular e PC",
+      "descricao": "Troca arquivos entre o celular e o PC pelo Wi-Fi, lendo um QR code. Sem cabo, sem nuvem e sem instalar nada no celular.",
+      "versao": "1.0.1",
+      "zip": "zips/arquivos_celular-1.0.1.zip",
+      "sha256": "0c04fba3d147c1e0bb46c247f369caa734ebd095f1a31c90220c80b038067066"
+    },
+    {
+      "id": "controle_pc",
+      "nome": "Controle do PC",
+      "descricao": "Mostra a tela do PC no celular e deixa usar o mouse e o teclado por ele, pelo Wi-Fi, lendo um QR code. Sem instalar nada no celular.",
+      "versao": "1.0.1",
+      "zip": "zips/controle_pc-1.0.1.zip",
+      "sha256": "a0cff0f998e6f4bac266e315f0b08d3d8b306790cc164df6f59cdd59e5b9b525"
     }
   ]
 }
